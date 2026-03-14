@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How I Generated $596,441 in 71 Days Selling Supplements | Sebastian Bohren</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --amber: #D97706;
+  --amber-light: #FCD34D;
+  --amber-dark: #92400E;
+  --amber-glow: rgba(217,119,6,0.25);
+  --amber-subtle: rgba(217,119,6,0.08);
+  --bg:  #060301;
+  --bg2: #0B0600;
+  --bg3: #110900;
+  --bg4: #160C00;
+  --bg5: #1C1000;
+  --border: rgba(252,211,77,0.11);
+  --border-sub: rgba(255,255,255,0.05);
+  --text: #FFF8EC;
+  --text-muted: #B8915A;
+  --text-dim: #6B5030;
+  --gold: #FCD34D;
+  --green: #34D399;
+  --red: #F87171;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(217,119,6,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(217,119,6,0.025) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+* { position: relative; z-index: 1; }
+
+/* ── REVENUE TICKER ── */
+.ticker-wrap {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  padding: 0;
+  white-space: nowrap;
+}
+.ticker-track {
+  display: inline-block;
+  animation: ticker 28s linear infinite;
+  padding: 11px 0;
+}
+@keyframes ticker {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 48px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+.ticker-item .badge {
+  background: var(--amber-subtle);
+  border: 1px solid var(--border);
+  color: var(--amber-light);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.ticker-item .val { color: var(--amber-light); font-weight: 800; }
+
+/* ── TOPBAR ── */
+.topbar {
+  position: sticky; top: 0; z-index: 1000;
+  background: rgba(6,3,1,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.topbar-left {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px; font-weight: 700;
+}
+.pulse-dot {
+  width: 8px; height: 8px;
+  background: var(--amber);
+  border-radius: 50%;
+  animation: pulse 1.6s ease-in-out infinite;
+  flex-shrink: 0;
+}
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 0 0 var(--amber-glow); }
+  50%      { box-shadow: 0 0 0 7px transparent; }
+}
+.topbar-date { color: var(--text-muted); font-size: 12px; font-weight: 500; }
+.topbar-urgency { color: var(--amber-light); font-weight: 800; font-size: 13px; }
+@media(max-width:768px) { .topbar-urgency { display: none; } }
+
+/* ── HERO ── */
+.hero {
+  padding: 72px 24px 64px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ── AUTHORITY BAR ── */
+.authority-bar {
+  display: flex; align-items: center; justify-content: center;
+  gap: 28px; flex-wrap: wrap;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 28px;
+  margin-bottom: 36px;
+}
+.auth-stat { text-align: center; }
+.auth-stat .num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px; color: var(--amber-light); line-height: 1;
+}
+.auth-stat .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 3px; }
+.auth-divider { width: 1px; height: 36px; background: var(--border); }
+@media(max-width:480px) { .auth-divider { display: none; } }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 11px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.14em; color: var(--amber-light);
+  border-left: 3px solid var(--amber);
+  padding-left: 10px; margin-bottom: 22px;
+}
+
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(50px, 9vw, 106px);
+  line-height: 0.88; letter-spacing: 0.01em;
+  margin-bottom: 22px; color: var(--text);
+}
+h1 .ac { color: var(--amber-light); }
+h1 .ol { -webkit-text-stroke: 2px var(--amber-light); color: transparent; }
+
+.hero-sub {
+  font-size: 18px; font-weight: 500;
+  color: var(--text-muted);
+  max-width: 640px; margin: 0 auto 10px; line-height: 1.6;
+}
+.hero-sub em { color: var(--amber-light); font-style: normal; font-weight: 700; }
+
+/* ── LOOM ── */
+.vsl-wrap {
+  max-width: 780px; margin: 28px auto 0;
+  border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+  box-shadow: 0 0 70px rgba(217,119,6,0.15);
+}
+.vsl-wrap > div { position: relative; padding-bottom: 65.04065040650406%; height: 0; }
+.vsl-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.cta-below-loom { text-align: center; margin-top: 24px; }
+
+/* ── REVENUE MILESTONE BAR ── */
+.milestone-bar {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 32px 28px;
+  margin: 44px auto 0;
+  max-width: 780px;
+  text-align: left;
+}
+.milestone-label {
+  font-size: 11px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.12em; color: var(--amber-light); margin-bottom: 24px;
+}
+.milestone-track {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0;
+  padding-top: 20px;
+}
+.milestone-track::before {
+  content: '';
+  position: absolute;
+  top: 20px; left: 0; right: 0;
+  height: 3px;
+  background: var(--border);
+  z-index: 0;
+}
+.milestone-progress {
+  position: absolute;
+  top: 20px; left: 0;
+  width: 85%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--amber-dark), var(--amber), var(--amber-light));
+  z-index: 1;
+  border-radius: 2px;
+}
+.m-node {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  flex: 1; min-width: 60px; position: relative; z-index: 2;
+}
+.m-dot {
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 800;
+  border: 2px solid var(--border);
+  background: var(--bg3);
+  flex-shrink: 0;
+}
+.m-node.done .m-dot {
+  background: var(--amber); border-color: var(--amber-light);
+  color: var(--bg);
+  box-shadow: 0 0 16px var(--amber-glow);
+}
+.m-node.current .m-dot {
+  background: var(--amber-light); border-color: #fff;
+  color: var(--bg); font-size: 11px;
+  box-shadow: 0 0 24px var(--amber-glow);
+}
+.m-val {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 14px; color: var(--text-muted); text-align: center; line-height: 1.2;
+  margin-top: 6px;
+}
+.m-node.done .m-val, .m-node.current .m-val { color: var(--amber-light); }
+.m-day { font-size: 10px; color: var(--text-dim); text-align: center; font-weight: 600; }
+.m-node.current .m-day { color: var(--amber-light); font-weight: 800; }
+.m-you-tag {
+  font-size: 10px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--amber-light);
+  background: var(--amber-subtle);
+  border: 1px solid var(--border);
+  border-radius: 4px; padding: 2px 6px; margin-top: 4px;
+  white-space: nowrap;
+}
+@media(max-width:560px) {
+  .milestone-track { gap: 0; }
+  .m-val { font-size: 11px; }
+}
+
+/* ── COLD VS WARM TABLE ── */
+.funnel-compare {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 32px 28px;
+  margin: 28px auto 0;
+  max-width: 780px;
+}
+.fc-label {
+  font-size: 11px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.12em; color: var(--amber-light); margin-bottom: 20px;
+}
+.fc-header {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 16px; padding-bottom: 12px;
+  border-bottom: 1px solid var(--border); margin-bottom: 4px;
+}
+.fch-bad {
+  font-size: 12px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--red);
+}
+.fch-good {
+  font-size: 12px; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--green);
+}
+.fc-rows { display: flex; flex-direction: column; gap: 0; }
+.fc-row {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 16px; padding: 13px 0;
+  border-bottom: 1px solid var(--border-sub);
+  align-items: start;
+}
+.fc-row:last-child { border-bottom: none; }
+.fc-bad {
+  font-size: 13px; color: var(--red); font-weight: 500;
+  display: flex; align-items: flex-start; gap: 8px; line-height: 1.4;
+}
+.fc-good {
+  font-size: 13px; color: var(--green); font-weight: 500;
+  display: flex; align-items: flex-start; gap: 8px; line-height: 1.4;
+}
+@media(max-width:560px) { .fc-header, .fc-row { grid-template-columns: 1fr; } }
+
+/* ── QUALIFIER STRIP ── */
+.qualifier-strip {
+  display: flex; align-items: center; justify-content: center;
+  gap: 12px; flex-wrap: wrap; margin-top: 36px;
+}
+.q-chip {
+  display: flex; align-items: center; gap: 7px;
+  background: var(--amber-subtle);
+  border: 1px solid var(--border); border-radius: 99px;
+  padding: 8px 18px; font-size: 13px; font-weight: 700; color: var(--text);
+}
+.q-chip .ck { color: var(--amber-light); font-size: 15px; }
+
+/* ── EVENT META + COUNTDOWN ── */
+.event-meta {
+  display: flex; align-items: center; justify-content: center;
+  gap: 20px; flex-wrap: wrap; margin-top: 28px;
+  font-size: 13px; color: var(--text-muted); font-weight: 600;
+}
+.event-meta span { display: flex; align-items: center; gap: 6px; }
+.event-meta .dot { color: var(--amber-light); }
+
+.countdown {
+  display: flex; align-items: center; justify-content: center;
+  gap: 12px; margin-top: 20px; flex-wrap: wrap;
+}
+.cd-block { text-align: center; }
+.cd-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px; line-height: 1;
+  color: var(--amber-light);
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 18px; min-width: 72px; display: block;
+}
+.cd-label { font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 5px; }
+.cd-sep { font-family: 'Bebas Neue', sans-serif; font-size: 36px; color: var(--text-dim); padding-bottom: 16px; }
+.scarcity { font-size: 13px; color: var(--text-muted); margin-top: 16px; font-weight: 600; }
+.scarcity strong { color: var(--amber-light); }
+
+.social-proof-bar {
+  display: flex; align-items: center; justify-content: center;
+  gap: 12px; margin-top: 20px; font-size: 13px; color: var(--text-muted); flex-wrap: wrap;
+}
+.avatars { display: flex; }
+.avatar {
+  width: 28px; height: 28px; border-radius: 50%;
+  border: 2px solid var(--bg); margin-left: -8px;
+  font-family: 'Bebas Neue', sans-serif; font-size: 11px;
+  display: flex; align-items: center; justify-content: center; color: #fff;
+}
+.avatar:first-child { margin-left: 0; }
+.av1 { background: #D97706; } .av2 { background: #b45309; }
+.av3 { background: #92400e; } .av4 { background: #d97706; }
+.stars { color: #FCD34D; letter-spacing: 1px; }
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-block;
+  background: var(--amber); color: var(--bg);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px; letter-spacing: 0.07em;
+  padding: 16px 52px; border-radius: 8px; border: none;
+  cursor: pointer; text-decoration: none;
+  box-shadow: 0 0 40px var(--amber-glow), 0 6px 24px rgba(217,119,6,0.28);
+  transition: all 0.22s ease; overflow: hidden; position: relative; font-weight: 900;
+}
+.btn::after {
+  content: ''; position: absolute; top: 0; left: -100%;
+  width: 60%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent);
+  transition: left 0.5s ease;
+}
+.btn:hover::after { left: 150%; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 0 60px rgba(217,119,6,0.5), 0 10px 32px rgba(217,119,6,0.3); }
+.btn.full { display: block; width: 100%; text-align: center; }
+
+/* ── SYSTEM SECTION ── */
+.system-section { background: var(--bg2); padding: 80px 24px; }
+.section-inner { max-width: 980px; margin: 0 auto; }
+.section-tag { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: var(--amber-light); margin-bottom: 12px; }
+.section-headline { font-family: 'Bebas Neue', sans-serif; font-size: clamp(36px, 5vw, 64px); line-height: 0.92; margin-bottom: 14px; }
+.section-headline .ac { color: var(--amber-light); }
+.section-sub { font-size: 16px; color: var(--text-muted); max-width: 560px; margin-bottom: 48px; line-height: 1.6; }
+.cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media(max-width:768px) { .cards-grid { grid-template-columns: 1fr; } }
+.sys-card {
+  background: var(--bg3); border: 1px solid var(--border); border-radius: 12px;
+  padding: 28px 24px; border-top: 3px solid var(--amber);
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.sys-card.visible { opacity: 1; transform: translateY(0); }
+.card-icon { font-size: 26px; margin-bottom: 14px; }
+.card-tag { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--amber-light); margin-bottom: 8px; }
+.card-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; margin-bottom: 10px; letter-spacing: 0.04em; }
+.card-body { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+/* ── AGENDA ── */
+.agenda-section { background: var(--bg); padding: 80px 24px; }
+.ag-list { margin-top: 44px; display: flex; flex-direction: column; gap: 0; }
+.ag-item {
+  display: grid; grid-template-columns: 68px 1fr; gap: 0;
+  border-bottom: 1px solid var(--border-sub); padding: 28px 0;
+  opacity: 0; transform: translateX(-16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.ag-item.visible { opacity: 1; transform: translateX(0); }
+.ag-num {
+  font-family: 'Bebas Neue', sans-serif; font-size: 42px;
+  color: var(--amber-light); line-height: 1;
+  background: var(--amber-subtle);
+  display: flex; align-items: flex-start; justify-content: center;
+  padding-top: 4px; border-radius: 8px 0 0 8px; min-height: 60px;
+}
+.ag-content { padding-left: 24px; }
+.ag-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.04em; margin-bottom: 8px; color: var(--text); }
+.ag-body { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+/* ── WHO / SKIP ── */
+.who-section { background: var(--bg2); padding: 80px 24px; }
+.who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 44px; }
+@media(max-width:640px) { .who-grid { grid-template-columns: 1fr; } }
+.who-col { background: var(--bg3); border: 1px solid var(--border); border-radius: 12px; padding: 28px 24px; }
+.who-col-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.06em; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.who-col.yes .who-col-title { color: var(--green); }
+.who-col.skip .who-col-title { color: var(--red); }
+.who-row { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text-muted); margin-bottom: 14px; line-height: 1.5; }
+.who-row .wi { flex-shrink: 0; margin-top: 1px; font-size: 15px; }
+.who-col.yes .wi { color: var(--green); }
+.who-col.skip .wi { color: var(--red); }
+
+/* ── HOST ── */
+.host-section { background: var(--bg); padding: 80px 24px; }
+.host-grid { display: grid; grid-template-columns: 280px 1fr; gap: 48px; align-items: start; }
+@media(max-width:768px) { .host-grid { grid-template-columns: 1fr; } }
+.host-left { text-align: center; }
+.host-initials {
+  width: 160px; height: 160px; margin: 0 auto 20px; border-radius: 16px;
+  background: linear-gradient(135deg, var(--bg3), var(--bg4));
+  border: 1px solid var(--border);
+  box-shadow: 0 0 40px var(--amber-glow);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Bebas Neue', sans-serif; font-size: 72px; color: var(--amber-light); letter-spacing: 0.04em;
+}
+.host-stats { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+.stat-b {
+  background: var(--bg2); border: 1px solid var(--border); border-radius: 8px;
+  padding: 14px 16px; text-align: left;
+  opacity: 0; transform: translateY(12px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.stat-b.visible { opacity: 1; transform: translateY(0); }
+.stat-b .sval { font-family: 'Bebas Neue', sans-serif; font-size: 28px; color: var(--amber-light); line-height: 1; }
+.stat-b .slabel { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px; }
+.host-name { font-family: 'Bebas Neue', sans-serif; font-size: 52px; line-height: 0.9; margin-bottom: 8px; letter-spacing: 0.02em; }
+.host-title { font-size: 13px; font-weight: 700; color: var(--amber-light); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 20px; }
+.host-bio { font-size: 15px; color: var(--text-muted); line-height: 1.7; border-left: 2px solid rgba(217,119,6,0.3); padding-left: 20px; margin-bottom: 24px; }
+.result-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.result-chip { background: var(--amber-subtle); border: 1px solid var(--border); border-radius: 6px; padding: 6px 14px; font-size: 12px; font-weight: 700; color: var(--amber-light); }
+
+/* ── TESTIMONIALS ── */
+.testi-section { background: var(--bg2); padding: 80px 24px; }
+.testi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 44px; }
+@media(max-width:640px) { .testi-grid { grid-template-columns: 1fr; } }
+.testi-card {
+  background: var(--bg3); border: 1px solid var(--border); border-radius: 12px; padding: 24px;
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.testi-card.visible { opacity: 1; transform: translateY(0); }
+.testi-thumb {
+  width: 100%; height: 120px; background: var(--bg4); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 16px; border: 1px solid var(--border);
+  cursor: pointer; position: relative; overflow: hidden;
+}
+.play-btn { width: 44px; height: 44px; background: var(--amber); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--bg); font-size: 18px; }
+.result-badge { position: absolute; bottom: 8px; right: 8px; background: rgba(217,119,6,0.18); border: 1px solid var(--border); border-radius: 4px; padding: 3px 8px; font-size: 11px; font-weight: 700; color: var(--amber-light); }
+.testi-stars { color: #FCD34D; font-size: 13px; margin-bottom: 10px; }
+.testi-quote { font-size: 14px; color: var(--text-muted); font-style: italic; line-height: 1.6; margin-bottom: 14px; }
+.testi-meta { display: flex; align-items: center; gap: 10px; }
+.testi-avatar { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 14px; color: #fff; flex-shrink: 0; }
+.testi-name { font-size: 13px; font-weight: 700; color: var(--text); }
+.testi-handle { font-size: 12px; color: var(--text-dim); }
+
+/* ── REGISTER ── */
+.register-section { background: var(--bg2); padding: 80px 24px; }
+.register-inner {
+  max-width: 540px; margin: 0 auto;
+  background: var(--bg3); border: 1px solid var(--border); border-radius: 16px;
+  padding: 40px 36px; position: relative;
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.register-inner::before {
+  content: ''; position: absolute; top: 0; left: 24px; right: 24px; height: 3px;
+  background: linear-gradient(90deg, var(--amber-dark), var(--amber), var(--amber-light));
+  border-radius: 0 0 4px 4px;
+}
+.register-inner.visible { opacity: 1; transform: translateY(0); }
+.reg-title { font-family: 'Bebas Neue', sans-serif; font-size: 36px; line-height: 1; margin-bottom: 8px; text-align: center; }
+.reg-title .ac { color: var(--amber-light); }
+.reg-sub { font-size: 14px; color: var(--text-muted); text-align: center; margin-bottom: 28px; }
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 6px; }
+.form-group input {
+  width: 100%; background: var(--bg4); border: 1px solid var(--border); border-radius: 8px;
+  padding: 13px 16px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; color: var(--text);
+  outline: none; transition: border-color 0.2s;
+}
+.form-group input:focus { border-color: var(--amber); }
+.form-group input::placeholder { color: var(--text-dim); }
+.privacy { font-size: 11px; color: var(--text-dim); text-align: center; margin-top: 12px; line-height: 1.5; }
+
+/* ── FINAL CTA ── */
+.final-cta { background: var(--bg); padding: 80px 24px; text-align: center; position: relative; overflow: hidden; }
+.final-cta::before {
+  content: ''; position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(217,119,6,0.09) 0%, transparent 70%);
+  pointer-events: none;
+}
+.final-divider { width: 44px; height: 2px; background: var(--amber); margin: 0 auto 32px; border-radius: 2px; }
+.final-headline { font-family: 'Bebas Neue', sans-serif; font-size: clamp(40px, 6vw, 72px); line-height: 0.9; margin-bottom: 20px; }
+.final-headline .ac { color: var(--amber-light); }
+.final-body { font-size: 16px; color: var(--text-muted); max-width: 520px; margin: 0 auto 32px; line-height: 1.7; }
+.final-scarcity { font-size: 13px; color: var(--text-muted); margin-top: 16px; }
+.final-scarcity strong { color: var(--amber-light); }
+
+/* ── FOOTER ── */
+footer { background: var(--bg2); border-top: 1px solid var(--border); padding: 28px 24px; text-align: center; }
+.footer-tagline { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; color: var(--text-dim); margin-bottom: 10px; }
+.footer-copy { font-size: 11px; color: var(--text-dim); line-height: 1.6; }
+
+@media(max-width:480px) {
+  .hero { padding: 48px 16px 40px; }
+  .cd-num { font-size: 36px; padding: 6px 12px; min-width: 56px; }
+  .register-inner { padding: 28px 20px; }
+  .ag-item { grid-template-columns: 52px 1fr; }
+  .milestone-bar, .funnel-compare { padding: 22px 16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- REVENUE TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="badge">REVENUE</span> Day 1–30 <span class="val">$187,220</span> · supplement brand</span>
+    <span class="ticker-item"><span class="badge">MRR</span> Month 2 <span class="val">$204,650</span> · recurring model</span>
+    <span class="ticker-item"><span class="badge">REVENUE</span> Day 71 Total <span class="val">$596,441</span> · organic + system</span>
+    <span class="ticker-item"><span class="badge">CLIENT WIN</span> Ryan M. <span class="val">$120K in 45 days</span> · ecom brand</span>
+    <span class="ticker-item"><span class="badge">MRR</span> Alex T. <span class="val">$500K+/pm</span> · scaled with MRR stack</span>
+    <span class="ticker-item"><span class="badge">RESULT</span> Jordan F. <span class="val">$0 → $80K/mo</span> · 60 days</span>
+    <span class="ticker-item"><span class="badge">CLIENT WIN</span> Caleb R. <span class="val">$240K in 3 months</span> · supplement niche</span>
+    <span class="ticker-item"><span class="badge">REVENUE</span> Current MRR <span class="val">$500K+/pm</span> · Sebastian Bohren</span>
+    <!-- duplicate -->
+    <span class="ticker-item"><span class="badge">REVENUE</span> Day 1–30 <span class="val">$187,220</span> · supplement brand</span>
+    <span class="ticker-item"><span class="badge">MRR</span> Month 2 <span class="val">$204,650</span> · recurring model</span>
+    <span class="ticker-item"><span class="badge">REVENUE</span> Day 71 Total <span class="val">$596,441</span> · organic + system</span>
+    <span class="ticker-item"><span class="badge">CLIENT WIN</span> Ryan M. <span class="val">$120K in 45 days</span> · ecom brand</span>
+    <span class="ticker-item"><span class="badge">MRR</span> Alex T. <span class="val">$500K+/pm</span> · scaled with MRR stack</span>
+    <span class="ticker-item"><span class="badge">RESULT</span> Jordan F. <span class="val">$0 → $80K/mo</span> · 60 days</span>
+    <span class="ticker-item"><span class="badge">CLIENT WIN</span> Caleb R. <span class="val">$240K in 3 months</span> · supplement niche</span>
+    <span class="ticker-item"><span class="badge">REVENUE</span> Current MRR <span class="val">$500K+/pm</span> · Sebastian Bohren</span>
+  </div>
+</div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-left">
+    <div class="pulse-dot"></div>
+    <span>Free Live Masterclass</span>
+    <span class="topbar-date">· <span id="bar-date"></span></span>
+  </div>
+  <div class="topbar-urgency">⚡ Only 47 Seats — Closes Tonight</div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+
+  <!-- Authority Bar -->
+  <div class="authority-bar">
+    <div class="auth-stat">
+      <div class="num">$596K</div>
+      <div class="label">In 71 Days</div>
+    </div>
+    <div class="auth-divider"></div>
+    <div class="auth-stat">
+      <div class="num">$500K+</div>
+      <div class="label">Per Month MRR</div>
+    </div>
+    <div class="auth-divider"></div>
+    <div class="auth-stat">
+      <div class="num">20</div>
+      <div class="label">Years Old</div>
+    </div>
+    <div class="auth-divider"></div>
+    <div class="auth-stat">
+      <div class="num">Tampa</div>
+      <div class="label">Florida</div>
+    </div>
+  </div>
+
+  <div class="eyebrow">Free Live Masterclass · Ecom & Brand Operators Only</div>
+
+  <h1>HOW I HIT<br><span class="ac">$596,441</span><br>IN <span class="ol">71 DAYS</span><br>SELLING SUPPS</h1>
+
+  <p class="hero-sub">The exact system behind <em>$500K+/pm MRR</em> — and how to replicate it without burning budget on unqualified leads or cold applications that never close.</p>
+
+  <!-- LOOM — right below headline/sub -->
+  <div class="vsl-wrap">
+    <div>
+      <iframe src="https://www.loom.com/embed/73fb38b4057a4a8090101671777cc143"
+        frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+      </iframe>
+    </div>
+  </div>
+
+  <div class="cta-below-loom">
+    <a href="#register" class="btn">Claim My Spot →</a>
+  </div>
+
+  <!-- UNIQUE ELEMENT 1: Revenue Milestone Bar -->
+  <div class="milestone-bar">
+    <div class="milestone-label">📈 The $596,441 in 71 Days — Revenue Breakdown</div>
+    <div class="milestone-track">
+      <div class="milestone-progress"></div>
+      <div class="m-node done">
+        <div class="m-dot">✓</div>
+        <div class="m-val">$0</div>
+        <div class="m-day">Day 1</div>
+      </div>
+      <div class="m-node done">
+        <div class="m-dot">✓</div>
+        <div class="m-val">$47K</div>
+        <div class="m-day">Day 14</div>
+      </div>
+      <div class="m-node done">
+        <div class="m-dot">✓</div>
+        <div class="m-val">$187K</div>
+        <div class="m-day">Day 30</div>
+      </div>
+      <div class="m-node done">
+        <div class="m-dot">✓</div>
+        <div class="m-val">$392K</div>
+        <div class="m-day">Day 50</div>
+      </div>
+      <div class="m-node current">
+        <div class="m-dot">🔥</div>
+        <div class="m-val">$596K</div>
+        <div class="m-day">Day 71</div>
+        <div class="m-you-tag">$500K+/pm</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- UNIQUE ELEMENT 2: Cold Application vs Warm Funnel -->
+  <div class="funnel-compare">
+    <div class="fc-label">⚡ Why Cold Applications Are Killing Your Close Rate</div>
+    <div class="fc-header">
+      <div class="fch-bad">❌ Direct Cold Application</div>
+      <div class="fch-good">✅ Warm Funnel First</div>
+    </div>
+    <div class="fc-rows">
+      <div class="fc-row">
+        <div class="fc-bad"><span>✗</span><span>They apply before they're warm — no context, no trust, no deal</span></div>
+        <div class="fc-good"><span>✓</span><span>Funnel warms them first — they arrive on the call pre-sold</span></div>
+      </div>
+      <div class="fc-row">
+        <div class="fc-bad"><span>✗</span><span>High volume of calls, low close rate — massive time drain</span></div>
+        <div class="fc-good"><span>✓</span><span>Fewer calls, higher quality — every call is a real opportunity</span></div>
+      </div>
+      <div class="fc-row">
+        <div class="fc-bad"><span>✗</span><span>Two links in bio split attention — leads don't know where to go</span></div>
+        <div class="fc-good"><span>✓</span><span>Single CTA → one clear path → zero decision fatigue</span></div>
+      </div>
+      <div class="fc-row">
+        <div class="fc-bad"><span>✗</span><span>Operational drag — bad-fit clients create scaling bottlenecks</span></div>
+        <div class="fc-good"><span>✓</span><span>Self-qualifying funnel removes drag before it starts</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Qualifier Strip -->
+  <div class="qualifier-strip">
+    <div class="q-chip"><span class="ck">✓</span> Selling or Scaling a Product</div>
+    <div class="q-chip"><span class="ck">✓</span> Want MRR, Not One-Off Sales</div>
+    <div class="q-chip"><span class="ck">✓</span> Ready to Build a System</div>
+  </div>
+
+  <!-- Event Meta -->
+  <div class="event-meta">
+    <span><span class="dot">📅</span> <span id="event-date-full"></span></span>
+    <span><span class="dot">🕗</span> 8:00 PM ET</span>
+    <span><span class="dot">📍</span> Zoom — Free</span>
+  </div>
+
+  <!-- Countdown -->
+  <div class="countdown">
+    <div class="cd-block"><span class="cd-num" id="days">00</span><div class="cd-label">Days</div></div>
+    <div class="cd-sep">:</div>
+    <div class="cd-block"><span class="cd-num" id="hours">00</span><div class="cd-label">Hours</div></div>
+    <div class="cd-sep">:</div>
+    <div class="cd-block"><span class="cd-num" id="minutes">00</span><div class="cd-label">Min</div></div>
+    <div class="cd-sep">:</div>
+    <div class="cd-block"><span class="cd-num" id="seconds">00</span><div class="cd-label">Sec</div></div>
+  </div>
+
+  <a href="#register" class="btn" style="margin-top:24px;">Claim My Spot →</a>
+
+  <p class="scarcity">⚠️ <strong>47 seats only.</strong> Live masterclass — no replay will be sent.</p>
+
+  <div class="social-proof-bar">
+    <div class="avatars">
+      <div class="avatar av1">RM</div>
+      <div class="avatar av2">AT</div>
+      <div class="avatar av3">JF</div>
+      <div class="avatar av4">CR</div>
+    </div>
+    <span class="stars">★★★★★</span>
+    <span style="color:var(--text-muted);font-size:13px;">Joined by <strong style="color:var(--text)">500+ operators</strong> scaling ecom brands with MRR</span>
+  </div>
+
+</section>
+
+<!-- SYSTEM / WHY -->
+<section class="system-section">
+  <div class="section-inner">
+    <div class="section-tag">The Framework</div>
+    <h2 class="section-headline">WHY MOST ECOM<br><span class="ac">BRANDS HIT A WALL</span></h2>
+    <p class="section-sub">Getting to $50K/mo is hustle. Getting to $500K+/pm is architecture. The difference is having a system that compounds — not a grind that burns out.</p>
+    <div class="cards-grid">
+      <div class="sys-card">
+        <div class="card-icon">🧱</div>
+        <div class="card-tag">The Problem</div>
+        <div class="card-title">Transactional Sales Don't Scale to $500K/pm</div>
+        <div class="card-body">One-off sales require constant new customers. MRR stacks revenue month over month. Without a recurring revenue model, you're starting from zero every 30 days — forever.</div>
+      </div>
+      <div class="sys-card">
+        <div class="card-icon">⚙️</div>
+        <div class="card-tag">The Mechanism</div>
+        <div class="card-title">The Warm Funnel + MRR Stack System</div>
+        <div class="card-body">Content builds trust → funnel warms the buyer → a single CTA removes friction → a recurring offer locks in the revenue. Every piece compounds on the last.</div>
+      </div>
+      <div class="sys-card">
+        <div class="card-icon">📈</div>
+        <div class="card-tag">The Result</div>
+        <div class="card-title">$596K in 71 Days. $500K+/pm. Repeatable.</div>
+        <div class="card-body">When the system is in place, every month starts higher than the last. Less time spent on bad-fit leads, more time building the machine that prints revenue while you sleep.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDA -->
+<section class="agenda-section">
+  <div class="section-inner">
+    <div class="section-tag">What You'll Learn</div>
+    <h2 class="section-headline">INSIDE THE<br><span class="ac">MASTERCLASS</span></h2>
+    <p class="section-sub">Five sessions. Real numbers. The exact playbook Sebastian used to go from zero to $596K in 71 days — and how to deploy it in your brand.</p>
+    <div class="ag-list">
+      <div class="ag-item">
+        <div class="ag-num">01</div>
+        <div class="ag-content">
+          <div class="ag-title">The $596K Breakdown: Exactly How the 71 Days Played Out</div>
+          <div class="ag-body">No vague frameworks. Sebastian walks through the real numbers — week by week, what was working, what broke, and how the MRR model turned a strong launch into a self-sustaining machine that hit $500K+/pm.</div>
+        </div>
+      </div>
+      <div class="ag-item">
+        <div class="ag-num">02</div>
+        <div class="ag-content">
+          <div class="ag-title">Building the Warm Funnel That Closes Itself</div>
+          <div class="ag-body">The problem with a direct application link isn't the application — it's that people aren't warm enough to say yes. You'll learn how to structure content and a funnel so leads arrive pre-sold, pre-qualified, and ready to move fast.</div>
+        </div>
+      </div>
+      <div class="ag-item">
+        <div class="ag-num">03</div>
+        <div class="ag-content">
+          <div class="ag-title">The MRR Stack: How to Build Recurring Revenue Into a Product Brand</div>
+          <div class="ag-body">Most supplement and ecom brands leave 60% of their revenue on the table by selling once and moving on. Sebastian breaks down the exact subscription and upsell architecture that converts one-time buyers into recurring monthly revenue — without a new product.</div>
+        </div>
+      </div>
+      <div class="ag-item">
+        <div class="ag-num">04</div>
+        <div class="ag-content">
+          <div class="ag-title">One CTA, One Path, Zero Decision Fatigue</div>
+          <div class="ag-body">Two links in your bio is two opportunities to lose the sale. You'll learn how to collapse your entire funnel into a single conversion path — so every visitor from IG knows exactly what to do next, and does it.</div>
+        </div>
+      </div>
+      <div class="ag-item">
+        <div class="ag-num">05</div>
+        <div class="ag-content">
+          <div class="ag-title">Removing Operational Drag to Scale Past $500K/pm</div>
+          <div class="ag-body">Scaling breaks when bad-fit leads, manual qualification, and operational chaos eat your time. Sebastian shares the exact systems that removed the drag from his brand — so growth became a function of the machine, not more hours worked.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO / SKIP -->
+<section class="who-section">
+  <div class="section-inner">
+    <div class="section-tag">Is This For You?</div>
+    <h2 class="section-headline">WHO SHOULD<br><span class="ac">ATTEND</span></h2>
+    <div class="who-grid">
+      <div class="who-col yes">
+        <div class="who-col-title">✓ YES — Attend If You...</div>
+        <div class="who-row"><span class="wi">✓</span><span>Are selling a physical or digital product and want to add a recurring revenue layer that compounds every month</span></div>
+        <div class="who-row"><span class="wi">✓</span><span>Are getting applications or leads but they're not warm enough to close — you're wasting time on bad-fit calls</span></div>
+        <div class="who-row"><span class="wi">✓</span><span>Are ready to replace hustle-based growth with a scalable system that doesn't require more hours every month</span></div>
+        <div class="who-row"><span class="wi">✓</span><span>Are serious about building a $100K–$500K+/pm brand and willing to implement the framework within 7 days</span></div>
+        <div class="who-row"><span class="wi">✓</span><span>Can attend live — this is a working session, not a recording. The Q&A at the end is where the real value lives.</span></div>
+      </div>
+      <div class="who-col skip">
+        <div class="who-col-title">✕ SKIP If You...</div>
+        <div class="who-row"><span class="wi">✕</span><span>Don't have a product or offer yet — this is for operators who are already in the game and want to scale</span></div>
+        <div class="who-row"><span class="wi">✕</span><span>Aren't willing to change your current funnel structure, even if it's producing low-quality leads and wasted calls</span></div>
+        <div class="who-row"><span class="wi">✕</span><span>Are looking for a passive income shortcut — building to $500K+/pm requires real systems and real execution</span></div>
+        <div class="who-row"><span class="wi">✕</span><span>Can't attend live — there will be no replay and the live breakdown includes details not shared anywhere else</span></div>
+        <div class="who-row"><span class="wi">✕</span><span>Are not committed to implementing — this masterclass is for action-takers, not note collectors</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOST -->
+<section class="host-section">
+  <div class="section-inner">
+    <div class="section-tag">Your Host</div>
+    <div class="host-grid">
+      <div class="host-left">
+        <div class="host-initials">SB</div>
+        <div class="host-stats">
+          <div class="stat-b">
+            <div class="sval">$596,441</div>
+            <div class="slabel">In 71 Days</div>
+          </div>
+          <div class="stat-b">
+            <div class="sval">$500K+</div>
+            <div class="slabel">Per Month MRR</div>
+          </div>
+          <div class="stat-b">
+            <div class="sval">20 yrs</div>
+            <div class="slabel">Tampa, Florida</div>
+          </div>
+        </div>
+      </div>
+      <div class="host-right">
+        <div class="host-name">SEBASTIAN<br>BOHREN</div>
+        <div class="host-title">Ecom Operator · Supplement Brand Founder · @sebastianxbohren</div>
+        <p class="host-bio">At 20 years old in Tampa, Sebastian did what most 30-year-old operators can't — he built a supplement brand from zero to $596,441 in 71 days, then scaled it to $500K+/pm in recurring revenue. Not through hacks or viral luck, but through a system: a warm funnel that qualified buyers before the call, a recurring revenue model that stacked month over month, and content that did the selling before anyone ever raised their hand.<br><br>The hard part wasn't the launch. It was fixing the conversion architecture — realizing that two bio links were bleeding leads, that cold applications killed close rates, and that operational drag was the real ceiling. Once those were solved, the machine ran. Sebastian now teaches operators how to build the same system from scratch — so they stop grinding for one-off revenue and start stacking MRR that grows while they sleep.</p>
+        <div class="result-chips">
+          <div class="result-chip">$596K in 71 days</div>
+          <div class="result-chip">$500K+/pm MRR</div>
+          <div class="result-chip">20 yrs old · Tampa</div>
+          <div class="result-chip">Supplement brand founder</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <div class="section-inner">
+    <div class="section-tag">Operator Results</div>
+    <h2 class="section-headline">OPERATORS WHO<br><span class="ac">RAN THE SYSTEM</span></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-thumb">
+          <div class="play-btn">▶</div>
+          <div class="result-badge">$120K in 45 days</div>
+        </div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"I had a direct application link and was getting 20 calls a week — closing maybe 2. Sebastian's warm funnel system flipped that. <strong>$120K in my first 45 days running the new structure.</strong>"</p>
+        <div class="testi-meta">
+          <div class="testi-avatar" style="background:#D97706;">RM</div>
+          <div>
+            <div class="testi-name">Ryan M.</div>
+            <div class="testi-handle">Ecom Brand Operator · @ryanmbuilds</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-thumb">
+          <div class="play-btn">▶</div>
+          <div class="result-badge">$0 → $80K/mo</div>
+        </div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"I had the product and the audience but zero system. After adding the MRR layer Sebastian teaches, I went from one-off sales to <strong>$80K/month in recurring revenue in 60 days.</strong>"</p>
+        <div class="testi-meta">
+          <div class="testi-avatar" style="background:#b45309;">JF</div>
+          <div>
+            <div class="testi-name">Jordan F.</div>
+            <div class="testi-handle">Supplement Founder · @jordanfbuilds</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-thumb">
+          <div class="play-btn">▶</div>
+          <div class="result-badge">$240K in 3 months</div>
+        </div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Two links in my bio, direct booking, constant bad calls. Sebastian showed me how to collapse the whole thing into one path — <strong>$240K in the next 3 months, and my close rate tripled.</strong>"</p>
+        <div class="testi-meta">
+          <div class="testi-avatar" style="background:#92400e;">CR</div>
+          <div>
+            <div class="testi-name">Caleb R.</div>
+            <div class="testi-handle">Brand Operator · @calebr_builds</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-thumb">
+          <div class="play-btn">▶</div>
+          <div class="result-badge">Scaled to $500K+/pm</div>
+        </div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"I was stuck at $60K/mo for 6 months. The operational drag was killing me — bad-fit clients, manual everything. Sebastian's system removed every bottleneck. <strong>Hit $500K+/pm in under 5 months.</strong>"</p>
+        <div class="testi-meta">
+          <div class="testi-avatar" style="background:#D97706;">AT</div>
+          <div>
+            <div class="testi-name">Alex T.</div>
+            <div class="testi-handle">Ecom Operator · @alextbuilds</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section class="register-section" id="register">
+  <div class="section-inner">
+    <div class="register-inner">
+      <div class="reg-title">CLAIM YOUR <span class="ac">FREE SPOT</span></div>
+      <p class="reg-sub">Join 500+ ecom operators who are building recurring revenue systems.</p>
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="Your first name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="Your best email">
+      </div>
+      <div class="form-group">
+        <label>Instagram Handle</label>
+        <input type="text" placeholder="@yourhandle">
+      </div>
+      <div class="form-group">
+        <label>Current Monthly Revenue</label>
+        <input type="text" placeholder="e.g. $10K/mo, $50K/mo">
+      </div>
+      <div style="margin-top:24px;">
+        <a href="#" class="btn full">Claim My Spot →</a>
+      </div>
+      <p class="privacy">🔒 Your info is 100% secure. No spam. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="section-inner" style="text-align:center;">
+    <div class="final-divider"></div>
+    <h2 class="final-headline">STOP SELLING<br><span class="ac">ONE-OFF.</span><br>START STACKING MRR.</h2>
+    <p class="final-body">You already have the product. You already have the audience. What you're missing is the system that turns attention into recurring revenue — and removes every bottleneck standing between you and $500K+/pm. This masterclass shows you exactly how.</p>
+    <a href="#register" class="btn">Claim My Spot →</a>
+    <p class="final-scarcity" style="margin-top:16px;">⚠️ <strong>47 seats only.</strong> No replay. Live Q&A with Sebastian after the breakdown.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-tagline">For Ecom Operators Who Are Done With One-Off Revenue and Ready to Stack MRR</div>
+  <p class="footer-copy">© 2026 Sebastian Bohren · @sebastianxbohren · Tampa, FL · All Rights Reserved<br>Results shown are not typical and depend on individual effort, offer quality, and execution. Individual results will vary.</p>
+</footer>
+
+<script>
+const target = new Date();
+target.setDate(target.getDate() + 7);
+target.setHours(20, 0, 0, 0);
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const dateStr = `${DAYS[target.getDay()]}, ${MONTHS[target.getMonth()]} ${target.getDate()}`;
+document.getElementById('event-date-full').textContent = dateStr;
+document.getElementById('bar-date').textContent = dateStr;
+function tick() {
+  const diff = target - new Date();
+  if (diff <= 0) {
+    ['days','hours','minutes','seconds'].forEach(id => document.getElementById(id).textContent = '00');
+    return;
+  }
+  document.getElementById('days').textContent    = String(Math.floor(diff / 86400000)).padStart(2,'0');
+  document.getElementById('hours').textContent   = String(Math.floor((diff % 86400000) / 3600000)).padStart(2,'0');
+  document.getElementById('minutes').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2,'0');
+  document.getElementById('seconds').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2,'0');
+}
+tick(); setInterval(tick, 1000);
+
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.sys-card, .ag-item, .testi-card, .stat-b, .register-inner').forEach((el, i) => {
+  el.style.transitionDelay = `${(i % 4) * 85}ms`;
+  io.observe(el);
+});
+</script>
+</body>
+</html>
